@@ -1,3 +1,3 @@
 # Frontend Development
 
-Oskar Janczak 222189
+Lab assignments from a university frontend development course.
